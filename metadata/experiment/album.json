@@ -1,0 +1,26 @@
+{
+  "album_slug": "experiment",
+  "project_artist": "4s4f",
+  "album_title": "Experiment",
+  "release_type": "album",
+  "status": "in-preparation",
+  "primary_distributor": "Ditto",
+  "audio_format_source": "wav",
+  "cover_art_path": "assets/experiment/album.png",
+  "cover_animation_path": "assets/experiment/album-animation.mp4",
+  "profile_art_path": "assets/profile.png",
+  "language_source_policy": {
+    "spanish": "TTH",
+    "english": "TS2009",
+    "hebrew": "Masoretic"
+  },
+  "art_policy": {
+    "mode": "non-figurative",
+    "notes": "Use patterns, forms, textures, and color systems; avoid persons and depictions of beings/figures from sky, earth, or waters."
+  },
+  "notes": [
+    "Keep workflow flexible during early stage.",
+    "Track Suno task IDs and metadata as available.",
+    "Move style tags from filenames into metadata."
+  ]
+}

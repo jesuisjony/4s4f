@@ -1,0 +1,19 @@
+track_number,original_file,proposed_file,style,language,source_text
+1,"songs/experiment/1_john_1_1-4_[strings]_(hebrew).wav","songs/experiment/01-1-john-1-1-4-hebrew.wav",strings,hebrew,Masoretic
+2,"songs/experiment/1_john_1_1-4_[strings].wav","songs/experiment/02-1-john-1-1-4-english.wav",strings,english,TS2009
+3,"songs/experiment/1_reyes_18_16-46_[opera].wav","songs/experiment/03-1-reyes-18-16-46-spanish.wav",opera,spanish,TTH
+4,"songs/experiment/2_timothy_4_1-8_[ukelele].wav","songs/experiment/04-2-timothy-4-1-8-english.wav",ukelele,english,TS2009
+5,"songs/experiment/apocalipsis_1_[folk_latino].wav","songs/experiment/05-apocalipsis-1-spanish.wav","folk latino",spanish,TTH
+6,"songs/experiment/apocalipsis_13_[rock].wav","songs/experiment/06-apocalipsis-13-spanish.wav",rock,spanish,TTH
+7,"songs/experiment/apocalipsis_22_[metal].wav","songs/experiment/07-apocalipsis-22-spanish.wav",metal,spanish,TTH
+8,"songs/experiment/jeremias_14_[flamenco].wav","songs/experiment/08-jeremias-14-spanish.wav",flamenco,spanish,TTH
+9,"songs/experiment/jeremias_3_[reggaeton].wav","songs/experiment/09-jeremias-3-spanish.wav",reggaeton,spanish,TTH
+10,"songs/experiment/juan_15_[balada].wav","songs/experiment/10-juan-15-spanish.wav",balada,spanish,TTH
+11,"songs/experiment/lamentations_1_[flamenco]_(hebrew).wav","songs/experiment/11-lamentations-1-hebrew.wav",flamenco,hebrew,Masoretic
+12,"songs/experiment/lamentations_1_[flamenco].wav","songs/experiment/12-lamentations-1-english.wav",flamenco,english,TS2009
+13,"songs/experiment/mateo_23_8-39_[opera].wav","songs/experiment/13-mateo-23-8-39-spanish.wav",opera,spanish,TTH
+14,"songs/experiment/mateo_24_(1)_[balada_pop].wav","songs/experiment/14-mateo-24-part-1-spanish.wav","balada pop",spanish,TTH
+15,"songs/experiment/mateo_24_(2)_[balada_pop].wav","songs/experiment/15-mateo-24-part-2-spanish.wav","balada pop",spanish,TTH
+16,"songs/experiment/psalm_23_(hebrew)_[italian].wav","songs/experiment/16-psalm-23-hebrew.wav",italian,hebrew,Masoretic
+17,"songs/experiment/salmo_137_[flamenco].wav","songs/experiment/17-salmo-137-spanish.wav",flamenco,spanish,TTH
+18,"songs/experiment/salmo_23_[italiana].wav","songs/experiment/18-salmo-23-spanish.wav",italiana,spanish,TTH
